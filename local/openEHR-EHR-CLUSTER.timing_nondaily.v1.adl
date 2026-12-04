@@ -117,7 +117,7 @@ In use cases where it can be safely assumed that an activity should be carried o
 		["original_namespace"] = <"org.openehr">
 		["original_publisher"] = <"openEHR Foundation">
 		["custodian_namespace"] = <"org.openehr">
-		["MD5-CAM-1.0.1"] = <"a64138299155ed985d7298ce74f7c393">
+		["MD5-CAM-1.0.1"] = <"aa48574315f32ad2b9cf37cadcc9efaa">
 		["build_uid"] = <"2ef82baf-6b4f-4485-9308-810aaae13914">
 		["revision"] = <"1.1.2">
 	>
@@ -916,12 +916,12 @@ ontology
 					description = <"*The activity should take place in relation to a specific named event. (en)">
 				>
 				["at0007"] = <
-					text = <"*Monday (en)">
-					description = <"*The activity should take place on Monday. (en)">
+					text = <"Lunes">
+					description = <"La actividad debe tener lugar el lunes">
 				>
 				["at0008"] = <
-					text = <"*Tuesday (en)">
-					description = <"*The activity should take place on Tuesday. (en)">
+					text = <"Martes">
+					description = <"La actividad debe tener lugar el martes">
 				>
 				["at0009"] = <
 					text = <"Tiempo relativo al evento">
@@ -951,24 +951,24 @@ ontology
 					comment = <"*For example: '3 days per week', '2-4 days per month'. Specific details about the timing within each 24 hour period is specified within the CLUSTER.timing_daily archetype. (en)">
 				>
 				["at0016"] = <
-					text = <"*Wednesday (en)">
-					description = <"*The activity should take place on Wednesday. (en)">
+					text = <"Miércoles">
+					description = <"La actividad debe tener lugar el miércoles">
 				>
 				["at0017"] = <
-					text = <"*Thursday (en)">
-					description = <"*The activity should take place on Thursday. (en)">
+					text = <"Jueves">
+					description = <"La actividad debe tener lugar el jueves">
 				>
 				["at0018"] = <
-					text = <"*Friday (en)">
-					description = <"*The activity should take place on Friday. (en)">
+					text = <"Viernes">
+					description = <"La actividad debe tener lugar el viernes">
 				>
 				["at0019"] = <
-					text = <"*Saturday (en)">
-					description = <"*The activity should take place on Saturday. (en)">
+					text = <"Sábado">
+					description = <"La actividad debe tener lugar el sábado">
 				>
 				["at0020"] = <
-					text = <"*Sunday (en)">
-					description = <"*The activity should take place on Sunday. (en)">
+					text = <"Domingo">
+					description = <"La actividad debe tener lugar el domingo">
 				>
 				["at0021"] = <
 					text = <"Descripción de la pauta temporal">
